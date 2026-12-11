@@ -14,6 +14,11 @@ Related to the tools, it was used the **Python** language, and the libraries bel
 
 ## Images and Videos
 
+### The grid and the ship
+
+![Naval grid](notebooks/tmp/naval_grid.png)
+
+### The ship moving
 [![Ship moving](notebooks/tmp/ship_moving.gif)](notebooks/tmp/ship_moving.gif)
 
 ## Read instructions

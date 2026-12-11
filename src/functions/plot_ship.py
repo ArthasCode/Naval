@@ -4,7 +4,9 @@ import matplotlib.pyplot as plt
 def plot_ship_and_return_artists(
 		ship: tuple = (0,0),
 		shape: tuple = (10,10),
-		vel: tuple = (2,2)
+		vel: tuple = (2,2),
+		*,
+		save_fig_path: str = "" 
 ):
 	"""
 	A function to draw and plot a ship, with it's velocity vector,
@@ -14,6 +16,7 @@ def plot_ship_and_return_artists(
 	ship - the ship to be drawn
 	shape - the shape of the grid
 	vel - the velocity coordinates (with it's origin on the ship)
+	save_fig_path - the path for saving the chart
 
 	Returns: 
 	fig - the Figure object (matplotlib)
@@ -48,6 +51,9 @@ def plot_ship_and_return_artists(
 		xytext=ship,
 		arrowprops=dict(arrowstyle="->", color='green')
 	)
+
+	if save_fig_path:
+		fig.savefig(save_fig_path)
 	
 	return fig, ax, scat, anno
 
@@ -55,7 +61,9 @@ def plot_ship_and_return_artists(
 def plot_ship(
 		ship: tuple = (0,0),
 		shape: tuple = (10,10),
-		vel: tuple = (2,2)
+		vel: tuple = (2,2),
+		*,
+		save_fig_path: str = "" 
 	):
 	"""
 	A function to draw and plot a ship, with it's velocity vector,
@@ -65,11 +73,12 @@ def plot_ship(
 	ship - the ship to be drawn
 	shape - the shape of the grid
 	vel - the velocity coordinates (with it's origin on the ship)
+	save_fig_path - the path for saving the chart
 
 	Returns: 
 	fig - the Figure object (matplotlib)
 	ax - the Axes object (matplotlib)
 	"""
 	
-	fig, ax, _, _ = plot_ship_and_return_artists(ship, shape, vel)
+	fig, ax, _, _ = plot_ship_and_return_artists(ship, shape, vel, save_fig_path=save_fig_path)
 	return fig, ax
