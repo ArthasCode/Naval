@@ -12,9 +12,9 @@ Related to the tools, it was used the **Python** language, and the libraries bel
 * **pandas** (not yet used)
 * **scipy** (not yet used)
 
-## Images and Charts
+## Images and Videos
 
-Coming soon...
+[![Ship moving](notebooks/tmp/ship_moving.gif)](notebooks/tmp/ship_moving.gif)
 
 ## Read instructions
 
