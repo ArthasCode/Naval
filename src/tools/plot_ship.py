@@ -2,7 +2,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 def plot_ship_and_return_artists(
-		ship: tuple = (0,0),
+		ship_coords: tuple = (0,0),
 		shape: tuple = (10,10),
 		vel: tuple = (2,2),
 		*,
@@ -25,7 +25,7 @@ def plot_ship_and_return_artists(
 	anno - the object from ax.annotate method
 	"""
 	
-	fig, ax = plt.subplots(figsize=(5, 5))
+	fig, ax = plt.subplots(figsize=(7, 4.7))
 
 	grid_shape = shape
 	y_lim = grid_shape[1]
@@ -41,14 +41,14 @@ def plot_ship_and_return_artists(
 	
 	ax.grid(True)
 	
-	scat = ax.scatter(ship[0], ship[1], color='blue')
+	scat = ax.scatter(ship_coords[0], ship_coords[1], color='blue')
 	
 	vel_v = np.asarray(vel) # graduated in knot (or 1852 m/h = 0.514 m/s)
 	
 	anno = ax.annotate(
 		"",
-		xy=vel_v + ship, # defining the ship as the origin
-		xytext=ship,
+		xy=vel_v + ship_coords, # defining the ship as the origin
+		xytext=ship_coords,
 		arrowprops=dict(arrowstyle="->", color='green')
 	)
 
