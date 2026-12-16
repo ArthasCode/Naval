@@ -23,4 +23,5 @@ Related to the tools, it was used the **Python** language, and the libraries bel
 
 ## Read instructions
 
-Because the project is at its beginning, even i don't know how to run it properly, LOL.
+First of all, there are **Python notebooks**, in `notebooks` directory, where is **mainly tests** for the project, in majority with matplotlib.
+On `src/` is the main files for run the project, `.py` files, and in `tools/` is the custom classes and functions used.
