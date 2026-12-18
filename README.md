@@ -16,12 +16,16 @@ Related to the tools, it was used the **Python** language, and the libraries bel
 
 ### The grid and the ship
 
-![Naval grid](notebooks/tmp/naval_grid.png)
+![Naval grid](notebooks/kinematics/tmp/naval_grid.png)
 
 ### The ship moving
-[![Ship moving](notebooks/tmp/ship_moving.gif)](notebooks/tmp/ship_moving.gif)
+[![Ship moving](notebooks/kinematics/tmp/ship_moving.gif)](notebooks/tmp/ship_moving.gif)
+
+### Circular movement
+
+[![Circular movement](notebooks/dynamics/tmp/circular_movement_001.gif)](notebooks/dynamics/tmp/circular_movement_001.gif)
 
 ## Read instructions
 
-First of all, there are **Python notebooks**, in `notebooks` directory, where is **mainly tests** for the project, in majority with matplotlib.
+First of all, there are two differents directories, one to the kinematics funcionalities, and othe to the dynamics. On both, there are **Python notebooks**, in `notebooks` directory, where is **mainly tests** for the project, on majority with matplotlib.
 On `src/` is the main files for run the project, `.py` files, and in `tools/` is the custom classes and functions used.
