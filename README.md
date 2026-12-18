@@ -16,14 +16,14 @@ Related to the tools, it was used the **Python** language, and the libraries bel
 
 ### The grid and the ship
 
-![Naval grid](notebooks/kinematics/tmp/naval_grid.png)
+![Naval grid](kinematics/notebooks/tmp/naval_grid.png)
 
 ### The ship moving
-[![Ship moving](notebooks/kinematics/tmp/ship_moving.gif)](notebooks/tmp/ship_moving.gif)
+[![Ship moving](kinematics/notebooks/tmp/ship_moving.gif)](kinematics/notebooks/tmp/ship_moving.gif)
 
 ### Circular movement
 
-[![Circular movement](notebooks/dynamics/tmp/circular_movement_001.gif)](notebooks/dynamics/tmp/circular_movement_001.gif)
+[![Circular movement](dynamics/notebooks/tmp/circular_movement_001.gif)](dynamics/notebooks/tmp/circular_movement_001.gif)
 
 ## Read instructions
 
