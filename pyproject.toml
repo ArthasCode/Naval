@@ -3,5 +3,7 @@ requires = ["setuptools"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "tools"
-version = "0.1.0"
+name = "naval"
+version = "0.2.0"
+readme="README.md"
+authors = [{name="Arthas Brunnett", email="arthas.brunnett11@gmail.com"}]
