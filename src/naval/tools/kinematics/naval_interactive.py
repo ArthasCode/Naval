@@ -11,14 +11,16 @@ class NavalScene:
               ship: Ship,
               interval = 100,
               *,
-              vel_x_init: float = 0.5,
-              vel_y_init: float = 0.5,
               shape :tuple = (10,10)):
 		self.ship = ship
+		
 		self._init_ship_coords = self.ship.get_coords()
-		vel = np.array([vel_x_init, vel_y_init])
-		self.ship.set_vel(vel=vel)
-		self._init_vel = self.ship.get_vel()
+		
+		vel = self.ship.get_vel()
+		self._init_vel = vel
+		vel_x_init = vel[0]
+		vel_y_init = vel[1]
+		
 		self.interval = interval
 
 		self.fig, self.ax, self.scat, self.ann = plot_ship_and_return_artists(

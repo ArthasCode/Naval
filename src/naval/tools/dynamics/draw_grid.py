@@ -1,4 +1,6 @@
-def draw_fig():
+import matplotlib.pyplot as plt
+
+def draw_fig(ship_coords, v0, F, x_min = 0, x_max = 10, y_min = 0, y_max = 10):
     fig, ax = plt.subplots()
 
 
@@ -10,18 +12,18 @@ def draw_fig():
     ax.set_aspect("equal", adjustable="box")
     ax.grid(True)
     
-    scat = plt.scatter(s0[0], s0[1], color='blue')
+    scat = plt.scatter(ship_coords[0], ship_coords[1], color='blue')
     ann_v = plt.annotate(
         text='',
-        xytext=s0,
-        xy=s0 + v0,
+        xytext=ship_coords,
+        xy=ship_coords + v0,
         arrowprops=dict(arrowstyle="->", color='green')
     )
     
     ann_F = plt.annotate(
         text='',
-        xytext=s0,
-        xy=s0 + F,
+        xytext=ship_coords,
+        xy=ship_coords + F,
         arrowprops=dict(arrowstyle="->", color='orange')
     )
 
